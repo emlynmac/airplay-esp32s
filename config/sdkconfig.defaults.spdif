@@ -3,3 +3,4 @@
 #   idf.py -DSDKCONFIG_DEFAULTS="config/sdkconfig.defaults;config/sdkconfig.defaults.esp32s3;config/sdkconfig.defaults.spdif" build
 
 CONFIG_AUDIO_OUTPUT_SPDIF=y
+CONFIG_SPDIF_DO_IO=0
