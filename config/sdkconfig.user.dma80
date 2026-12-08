@@ -1,20 +1,7 @@
-# Button GPIOs (active-low, set to -1 to disable)
-CONFIG_BTN_PLAY_PAUSE_GPIO=4
-CONFIG_BTN_VOLUME_UP_GPIO=21
-CONFIG_BTN_VOLUME_DOWN_GPIO=5
-CONFIG_BTN_NEXT_GPIO=23
-CONFIG_BTN_PREV_GPIO=18
+# Pins (buttons, rotary encoder, OLED on GPIO3/1) are in boards/dma80.json.
 
-# Rotary encoder (clockwise raises the volume; swap A and B to reverse)
-CONFIG_BTN_ROTARY_A_GPIO=22
-CONFIG_BTN_ROTARY_B_GPIO=19
-
-# Display (I2C OLED)
-CONFIG_DISPLAY_ENABLED=y
-CONFIG_DISPLAY_BUS_I2C=y
-CONFIG_DISPLAY_I2C_SDA=3
-CONFIG_DISPLAY_I2C_SCL=1
-
+# Default Bluetooth PIN until one is saved in the web UI. Bluetooth itself is
+# a run-time setting now: switch it on in the web UI.
 CONFIG_BT_PIN_CODE="0503"
 CONFIG_TAS57XX_MAX_VOLUME=0
 

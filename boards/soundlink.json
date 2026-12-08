@@ -1,0 +1,42 @@
+{
+  "id": "soundlink",
+  "name": "SoundLink (SqueezeAMP)",
+  "chip": "esp32",
+  "i2s": {
+    "bck": 33,
+    "ws": 25,
+    "dout": 32
+  },
+  "spdif": {
+    "dout": 15
+  },
+  "i2c": {
+    "sda": 27,
+    "scl": 26
+  },
+  "dac": {
+    "type": "tas57xx",
+    "mute": 14,
+    "fault": 2
+  },
+  "display": {
+    "driver": "ssd1306",
+    "bus": "i2c",
+    "height": 32,
+    "flip": true,
+    "sda": 3,
+    "scl": 1
+  },
+  "led": {
+    "status": 12,
+    "error": 13,
+    "brightness": 80
+  },
+  "buttons": {
+    "play_pause": 21,
+    "volume_up": 23,
+    "volume_down": 4,
+    "next": 22,
+    "prev": 18
+  }
+}

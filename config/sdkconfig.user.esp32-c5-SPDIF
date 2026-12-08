@@ -1,6 +1,7 @@
 CONFIG_SENDSPIN_ENABLE=y
-CONFIG_AUDIO_OUTPUT_SPDIF=y
-CONFIG_SPDIF_DO_IO=7
+
+# S/PDIF output and its pin (GPIO7) are in boards/esp32c5-xiao-spdif.json now:
+# CONFIG_AUDIO_OUTPUT_SPDIF and CONFIG_SPDIF_DO_IO no longer exist.
 
 # Reduce Logging
 CONFIG_LOG_DEFAULT_LEVEL_WARN=y

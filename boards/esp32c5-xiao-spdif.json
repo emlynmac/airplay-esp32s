@@ -1,0 +1,15 @@
+{
+  "id": "esp32c5-xiao-spdif",
+  "name": "Seeed XIAO ESP32-C5 (S/PDIF)",
+  "chip": "esp32c5",
+  "output": "spdif",
+  "spdif": {
+    "dout": 7
+  },
+  "dac": {
+    "type": "none"
+  },
+  "led": {
+    "status": 27
+  }
+}

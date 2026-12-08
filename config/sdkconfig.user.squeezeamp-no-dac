@@ -1,7 +1,7 @@
-# Pretend like we are an ESP32 using SPDIF
-CONFIG_BOARD_SQUEEZEAMP=n
-CONFIG_BOARD_ESP32_GENERIC=y
+# S/PDIF-only SqueezeAMP: output and pin (GPIO15) are in
+# boards/squeezeamp-spdif.json.
 
 CONFIG_SENDSPIN_ENABLE=y
 
-CONFIG_AUDIO_OUTPUT_SPDIF=y
+# Reduce Logging
+CONFIG_LOG_DEFAULT_LEVEL_WARN=y

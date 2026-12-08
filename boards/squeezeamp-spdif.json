@@ -1,0 +1,17 @@
+{
+  "id": "squeezeamp-spdif",
+  "name": "SqueezeAMP, S/PDIF only (no DAC)",
+  "chip": "esp32",
+  "output": "spdif",
+  "spdif": {
+    "dout": 15
+  },
+  "dac": {
+    "type": "none"
+  },
+  "led": {
+    "status": 12,
+    "error": 13,
+    "brightness": 80
+  }
+}
